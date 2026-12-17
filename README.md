@@ -21,3 +21,10 @@ raw_picture&ensp;&ensp; ==> some example input picture to be used
 Backgrounds &ensp;==> background picture library   
 
 Edited by Chia-Sung Chang 12/20/2024
+
+-------------------------------------------------------------------------------------------------
+**Image sources / 圖片來源**
+
+The sample images in `raw_picture/` and the background images in `Backgrounds/` were collected from the internet and are used only for non-commercial academic purposes. All rights belong to their original owners. If you own any of these images and would like it removed, please open an issue in this repository and it will be taken down promptly.
+
+`raw_picture/` 與 `Backgrounds/` 中的圖片取自網路，僅供非商業的學術用途，版權皆屬原作者所有。如有侵權，請在本專案開 issue 告知，我會立即下架。
